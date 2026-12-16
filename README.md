@@ -43,6 +43,12 @@ Abre http://localhost:8080 en el navegador.
 
 > No vale abrir el `index.html` con doble clic: los navegadores bloquean las apps así. Usa siempre uno de esos comandos.
 
+**Comprobar que todo está bien** (antes de subir cambios):
+```bash
+scripts/lint.sh          # revisa que el JavaScript no tenga errores de escritura
+node tests/e2e.cjs       # prueba la demo en un navegador (necesita Playwright y Python)
+```
+
 ---
 
 ## 3. Publicarla gratis en GitHub Pages
